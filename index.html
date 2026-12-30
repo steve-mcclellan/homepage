@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Steve McClellan</title>
-  <meta name="description" content="Something new is coming — stay tuned." />
-  <meta name="robots" content="noindex" />
+  <title>Steve McClellan — You've figured out everything in your life except this.</title>
+  <meta name="description" content="Clinical hypnotherapist Steve McClellan works with accomplished women who've figured out everything in their life except love." />
 
   <!-- Meta Pixel Code -->
   <script>
@@ -27,85 +26,331 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@300;400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
 
   <style>
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+    :root {
+      --bg: #f7f4ee;
+      --ink: #1c1a17;
+      --muted: #6f6a60;
+      --accent: #8a6d3b;
+      --rule: #d8d1c4;
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     }
-
-    html, body {
-      height: 100%;
-    }
-
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      background: radial-gradient(ellipse at center, #141414 0%, #0a0a0a 70%);
-      color: #f0f0e8;
-      font-family: 'Inter', sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 100dvh;
-      padding: 2rem;
-      text-align: center;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-weight: 300;
+      font-size: 1.06rem;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
-
-    .container {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
+    .wrap { max-width: 740px; margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
+    section { padding-top: 3.75rem; padding-bottom: 3.75rem; border-top: 1px solid var(--rule); }
+    h1, h2, h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+      line-height: 1.15;
     }
-
     h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 300;
-      font-size: clamp(3rem, 10vw, 8rem);
-      letter-spacing: -0.02em;
-      line-height: 1;
-      color: #f0f0e8;
-      opacity: 0;
-      animation: fadeIn 0.6s ease-out 0.1s forwards;
+      font-size: clamp(2.6rem, 7vw, 4.2rem);
+      letter-spacing: -0.01em;
     }
-
-    .divider {
-      width: 40px;
-      height: 1px;
-      background: #3a3a3a;
-      margin: 2.5rem auto;
-      opacity: 0;
-      transform: scaleX(0);
-      animation: expandIn 0.5s ease-out 0.7s forwards;
+    h2 {
+      font-size: clamp(1.9rem, 4.5vw, 2.6rem);
+      margin-bottom: 1.75rem;
+      letter-spacing: -0.01em;
     }
+    h3 {
+      font-size: 1.5rem;
+      margin-bottom: .5rem;
+      font-weight: 500;
+    }
+    p { margin-bottom: 1.15rem; }
+    p:last-child { margin-bottom: 0; }
+    em { font-style: italic; }
+    .lede { font-size: 1.18rem; }
+    .muted { color: var(--muted); }
 
-    p {
-      font-family: 'Inter', sans-serif;
-      font-weight: 300;
-      font-size: clamp(0.75rem, 1.5vw, 0.875rem);
-      letter-spacing: 0.2em;
+    /* Hero */
+    .hero { padding-top: 5.5rem; padding-bottom: 3.75rem; text-align: left; }
+    .hero h1 { margin-bottom: 2rem; }
+    .hero p { font-size: 1.2rem; max-width: 34rem; }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 1rem 1.9rem;
+      background: var(--ink);
+      color: var(--bg);
+      font-family: var(--sans);
+      font-size: .82rem;
+      font-weight: 500;
+      letter-spacing: .14em;
       text-transform: uppercase;
-      color: #666660;
-      opacity: 0;
-      animation: fadeIn 0.6s ease-out 0.9s forwards;
+      text-decoration: none;
+      border: 1px solid var(--ink);
+      transition: background .2s ease, color .2s ease;
+    }
+    .btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn-quiet {
+      display: inline-block;
+      margin-top: 1.5rem;
+      color: var(--accent);
+      font-size: .82rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: .3rem;
+    }
+    .btn-quiet:hover { color: var(--ink); border-color: var(--ink); }
+
+    /* Pull line */
+    .pull {
+      font-family: var(--serif);
+      font-size: clamp(1.5rem, 3.5vw, 2rem);
+      font-style: italic;
+      line-height: 1.35;
+      color: var(--ink);
+      margin: 2rem 0 1.5rem;
     }
 
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to   { opacity: 1; }
+    /* Lists */
+    ul.clean { list-style: none; margin: 0 0 1rem; }
+    ul.clean li {
+      position: relative;
+      padding-left: 1.4rem;
+      margin-bottom: .7rem;
+    }
+    ul.clean li::before {
+      content: "";
+      position: absolute;
+      left: 0; top: .72em;
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    ul.tight { list-style: none; }
+    ul.tight li { margin-bottom: .45rem; padding-left: 1.1rem; position: relative; }
+    ul.tight li::before {
+      content: "—";
+      position: absolute; left: 0;
+      color: var(--accent);
+      font-size: .9rem;
     }
 
-    @keyframes expandIn {
-      from { opacity: 0; transform: scaleX(0); }
-      to   { opacity: 1; transform: scaleX(1); }
+    /* Diagnosis */
+    .notfault { font-family: var(--serif); font-size: clamp(1.8rem, 4vw, 2.4rem); margin-bottom: 1.5rem; }
+
+    /* About */
+    .about-photo {
+      display: block;
+      width: 100%;
+      max-width: 320px;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: 50% 30%;
+      filter: saturate(.92) contrast(1.02);
+      border: 1px solid var(--rule);
+      margin: 0 auto 2rem;
+    }
+    @media (min-width: 760px) {
+      .about-photo {
+        float: left;
+        width: 220px;
+        max-width: 220px;
+        margin: 0.35rem 2.25rem 1.25rem 0;
+      }
+      .about-text::after { content: ""; display: table; clear: both; }
+    }
+
+    /* What you get blocks */
+    .block { margin-bottom: 2.25rem; }
+    .block:last-child { margin-bottom: 0; }
+    .block h3 { font-family: var(--serif); font-size: 1.45rem; font-weight: 500; }
+
+    /* For you / not for you */
+    .two-col { display: grid; grid-template-columns: 1fr; gap: 2.25rem; }
+    @media (min-width: 700px) { .two-col { grid-template-columns: 1fr 1fr; gap: 3rem; } }
+    .two-col h3 { font-size: 1.35rem; }
+
+    /* CTA final */
+    .closing { text-align: left; }
+    .closing-photo {
+      display: block;
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      object-position: 50% 18%;
+      filter: saturate(.92) contrast(1.02);
+      border: 1px solid var(--rule);
+      margin-bottom: 2.5rem;
+    }
+    @media (max-width: 500px) {
+      .closing-photo { height: 240px; }
+    }
+    .closing .btn { margin-top: 2rem; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 2.5rem 0 3.5rem;
+      font-size: .82rem;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+    footer a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--rule); }
+    footer a:hover { color: var(--ink); border-color: var(--ink); }
+    footer .foot-line { margin-bottom: .3rem; }
+
+    @media (max-width: 500px) {
+      section { padding-top: 2.75rem; padding-bottom: 2.75rem; }
+      .hero { padding-top: 3.5rem; padding-bottom: 2.75rem; }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <h1>Steve McClellan</h1>
-    <div class="divider"></div>
-    <p>Something new is coming. Stay tuned.</p>
-  </div>
+
+  <!-- HERO -->
+  <header class="hero wrap">
+    <h1>You've figured out everything in your life except this.</h1>
+    <p>You've got a great career, great friends, and a life that looks great from the outside.</p>
+    <p>But there's something missing.</p>
+    <p>And then there's that one thing you don't talk about at brunch.</p>
+    <a class="btn-quiet" href="https://conversation.stevemcclellan.com">Request a Private Conversation</a>
+  </header>
+
+  <!-- RECOGNITION -->
+  <section class="wrap">
+    <h2>Let me guess.</h2>
+    <p>Dates feel like interviews. You run them like meetings: agenda, checklist, evaluation. And then you wonder why they felt like work.</p>
+    <p>The men who make you feel something? They're not available. The ones who are available don't do a thing for you.</p>
+    <p>You've read the books, listened to the podcasts, even done therapy. It might even have been the good kind: the kind that leaves you able to describe your patterns perfectly. And you still end up in the same place.</p>
+    <p>So you find yourself lying in bed wondering: <em>“Why is the one thing I want most the one thing I can't figure out?”</em></p>
+    <p>And what you may not have said, even to yourself, is this: you don't want to carry everything forever. You want to be with someone strong enough that you can put some of it down. Someone safe enough that you can relax. Maybe for the first time ever.</p>
+    <p class="pull">Does that sound about right?</p>
+    <a class="btn" href="https://conversation.stevemcclellan.com">Request a Private Conversation</a>
+  </section>
+
+  <!-- DIAGNOSIS -->
+  <section class="wrap">
+    <p class="notfault">It's not your fault.</p>
+    <p>Many of the strengths that helped you succeed in business and everywhere else, like your drive, your competence, your ability to carry everything? They're working against you here.</p>
+    <p>There's nothing wrong with those skills. They're just built for a different game.</p>
+    <p>Effectively, you're playing chess against a dance.</p>
+    <p>That explains why good advice led nowhere, and why trying harder just seemed to make things worse. And none of it says anything bad about you.</p>
+    <p>But what do you do with that?</p>
+    <p>Here's what we need to figure out: what game is this, really? What does it reward? And how do you succeed at what you actually want?</p>
+    <p>It wasn't that you needed more insight. What you needed was the answer to the right question.</p>
+    <p>Once you understand which game you're actually playing, everything you've learned over the years finally starts to matter. But simply knowing isn't enough. Knowing alone doesn't change what happens on a date. There are deeper patterns at play.</p>
+    <p>Helping you change those patterns, well, that's what I do.</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="wrap">
+    <div class="about-text">
+      <h2>I'm going to tell you things your friends won't.</h2>
+      <img class="about-photo" src="images/portrait-main-crop.jpg" alt="Steve McClellan" loading="lazy" />
+        <p>Sometimes because they don't know. Sometimes because they feel it would be impolite. Sometimes because they just don't want to rock the boat.</p>
+        <p>I'll tell you the whole truth, and I'll never lie to you for any reason: not to protect your feelings, not to bring you on as a client, and not to keep you as a client. When something you're doing is working against what you want, I'll show you exactly how. Kindly, and directly. And if you're willing, I'll help you change it.</p>
+        <p>I'm Steve McClellan. I've spent most of my adult life studying how the human mind works, and I've built that passion into a career as a clinical hypnotherapist. I'm based in Tampa Bay, and I work with people all over the world.</p>
+        <p>My specialty is helping successful women like you create the love lives they truly want.</p>
+        <p>And here's how I see that work.</p>
+        <p><strong>Men and women are different.</strong> It's no longer popular to say that, but it's still true, and pretending otherwise causes real problems. So much of the suffering I see traces right back to that pretending.</p>
+        <p>When you work with me, we don't pretend. We take reality as it is, warts and all.</p>
+        <p>When you're working from the wrong map, the farther you drive, the farther off course you get. When you're following advice that describes what men are supposed to want rather than what actually attracts the real man you want, you can follow that advice perfectly and still fail.</p>
+      <p>So when you work with me, you get the whole truth and my undivided attention. You and I work toward your goal, and I'm with you the whole way. We're a team.</p>
+    </div>
+  </section>
+
+  <!-- HOW THE WORK HAPPENS -->
+  <section class="wrap">
+    <h2>Here's what that looks like.</h2>
+    <p>We start by getting crystal clear on exactly where you are right now and where you want to be. Who you are as a person. Where you are in your journey. What you've tried so far. What you seem to be up against. And, very specifically: what are you looking for in a man? (What you personally want, not what society wants you to want.)</p>
+    <p>From there, we get to the key question: <strong>what does the man you're looking for want in a woman?</strong></p>
+    <p>You may have thought about this before, or you may not have. Either way is fine. And either way, the answer you'd give today is incomplete. Again, it's not your fault. There is so much bad information out there that it's almost certain some of what you've been working from is wrong. Careful thinking based on incorrect information still leads to an incorrect answer. And that's where I come in.</p>
+    <p>I use everything I've learned about how the mind works, how men work, and how attraction works at the subconscious level. You'll come away understanding who you need to be to attract the person you want.</p>
+    <p>Then, step by step, at whatever pace you're comfortable with, I'll guide you from where you are now to where you want to go.</p>
+    <p>There's no prebuilt, predefined program. Everything is built from the ground up around what we find in you and your specific situation.</p>
+    <p>Usually, this happens through weekly video calls over about six months. Accelerated options and in-person immersions are available. Your availability and enthusiasm set the schedule.</p>
+  </section>
+
+  <!-- WHAT YOU GET -->
+  <section class="wrap">
+    <h2>What you get.</h2>
+    <div class="block">
+      <h3>Access between sessions.</h3>
+      <p>When you work with me, you also get access to me by text between sessions. I'll give you my number. Maybe you want a second opinion on what a man really meant by something he said in a text, or how your reply might come across. I'll usually respond within a couple of hours, and always within a day. When you work with me, you're not doing this alone.</p>
+    </div>
+    <div class="block">
+      <h3>A real understanding of men.</h3>
+      <p>You'll gain a deep understanding of men: what makes a good man devoted, what can damage a good relationship, and how to inspire genuine appreciation. And this work changes more than your love life. Apply these principles, and you'll have better relationships with men in every part of your life.</p>
+    </div>
+    <div class="block">
+      <h3>The why behind all of it.</h3>
+      <p>Nothing is true just because I said so. I'll give you as much of the reasoning as you want, because understanding is part of the work. Making it stick and turning it into reality is the rest.</p>
+    </div>
+    <div class="block">
+      <h3>Hypnosis.</h3>
+      <p>Your sessions can also include hypnosis: the most direct way I know to break through the blocks that keep you from the life you want. During hypnosis you stay completely aware and in control. You'll never share anything you don't want to, and nobody can make you believe anything you don't want to. When your conscious and subconscious minds are on the same page and want the same thing, change stops being a fight.</p>
+    </div>
+  </section>
+
+  <!-- IS THIS FOR YOU -->
+  <section class="wrap">
+    <h2>Is this for you?</h2>
+    <div class="two-col">
+      <div>
+        <h3>This is for you if:</h3>
+        <ul class="clean">
+          <li>You've been collecting insights for years and you're tired of them not changing anything.</li>
+          <li>You're ready to be guided through the process of doing the real work.</li>
+          <li>You're ready to make a five-figure commitment, and you expect to get what you pay for.</li>
+          <li>You've had a nagging feeling that all that advice was missing something fundamental.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>This is not for you if:</h3>
+        <ul class="clean">
+          <li>You want to be told it's all men's fault.</li>
+          <li>You want tricks to get a man to want you. This is about becoming genuinely attractive to the man you want, because that's the only way it lasts.</li>
+          <li>You want a boyfriend in 30 days without doing any work on yourself.</li>
+          <li>You'd rather stay comfortable than change your results.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCRETION -->
+  <section class="wrap">
+    <h2>Discretion.</h2>
+    <p>When we work together, your privacy is absolute. My clients are established professionals with reputations to manage, and I understand that. I never share a client's experience with anyone unless she enthusiastically invites me to. Most prefer complete privacy, and that's great. Whatever happens between us stays between us.</p>
+  </section>
+
+  <!-- CLOSING CTA -->
+  <section class="wrap closing">
+    <img class="closing-photo" src="images/portrait-alt-crop.jpg" alt="Steve McClellan" loading="lazy" />
+    <h2>The next step is a free conversation.</h2>
+    <p>No forms to fill out to sell yourself, and no pressure. Click the button to reserve a spot on my calendar. We'll chat over video about where you are, where you want to be, and whether I'm the right person to help you get from A to B.</p>
+    <p>If I'm not, I'll tell you that too. (You know that thing about not lying? I really meant it.)</p>
+    <p><strong>Click this button, and let's talk.</strong></p>
+    <a class="btn" href="https://conversation.stevemcclellan.com">Request a Private Conversation</a>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p class="foot-line"><strong>Steve McClellan</strong> · Clinical Hypnotherapist · Tampa Bay, FL · Serving clients worldwide</p>
+      <p class="foot-line"><a href="mailto:contact@stevemcclellan.com">contact@stevemcclellan.com</a> · 727-697-7995</p>
+      <p class="foot-line">© 2026 The Steve McClellan Group, LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
 </body>
 </html>
